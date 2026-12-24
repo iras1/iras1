@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 256" width="1200" height="256">
+ <defs>
+  <linearGradient id="sky" x2=".85" y2=".55"><stop stop-color="#101938"/><stop offset=".6" stop-color="#374784"/><stop offset="1" stop-color="#9885bc"/></linearGradient>
+  <radialGradient id="haze" cx=".76" cy=".75" r=".43"><stop stop-color="#ffdfaf"/><stop offset=".34" stop-color="#ffaeac" stop-opacity=".7"/><stop offset="1" stop-color="#f29ca7" stop-opacity="0"/></radialGradient>
+  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#968cbe"/><stop offset="1" stop-color="#27386a"/></linearGradient>
+  <clipPath id="edge"><rect width="1200" height="256" rx="23"/></clipPath>
+ </defs>
+ <g clip-path="url(#edge)">
+  <rect width="1200" height="256" fill="url(#sky)"/><rect width="1200" height="256" fill="url(#haze)"/>
+  <path fill="#fff" opacity=".78" d="M62 47h2v2h-2zM229 38h2v2h-2zM333 62h2v2h-2zM463 35h3v3h-3zM583 106h2v2h-2zM657 65h2v2h-2zM750 23h2v2h-2zM818 85h2v2h-2zM1000 58h2v2h-2zM1114 24h2v2h-2z"/>
+  <path fill="#fff5cb" d="m546 47 2 8 7 2-7 2-2 8-2-8-7-2 7-2zm-163 49 3 12 11 3-11 3-3 12-3-12-11-3 11-3z"/>
+  <path fill="#ffede0" d="m735 64 120-39-117 41z" opacity=".8"/>
+  <circle cx="897" cy="117" r="40" fill="#fff4cd"/>
+  <path d="M300 201 525 131 560 141 648 115 731 151 819 132 892 162 963 139 1027 109 1200 165V230H300Z" fill="#686098" opacity=".58"/>
+  <path d="M340 200 508 150 614 163 681 145 741 166 784 161 879 187 960 166 1008 167 1126 109 1200 101V211Z" fill="#444579"/>
+  <path d="M0 190H1200V256H0Z" fill="url(#water)"/>
+  <path d="M838 193h115l-38 3h-55zm27 8h65l-11 2h-37zm-25 10h92l-54 2zm33 8h54l-15 2zm-17 11h98l-74 2z" fill="#ffd7ba" opacity=".85"/>
+  <path d="M0 138 101 160 186 146 300 181 460 166 574 191 740 199 478 208 582 225 703 256H0ZM1200 114 1104 158 1080 157 994 188 936 192 1112 201 1050 215 1200 226Z" fill="#232e56"/>
+  <path fill="#101b36" d="M0 176 94 199 224 191 316 215 427 225 522 256H0ZM1200 164 1150 196 1142 143 1132 200 1120 164 1116 209 1060 224 994 231 943 256H1200Z"/>
+  <text x="84" y="134" fill="#fff9ee" font-family="Georgia,DejaVu Serif,serif" font-size="75" font-style="italic" letter-spacing="-3">Ciallmiu</text>
+ </g>
+</svg>
